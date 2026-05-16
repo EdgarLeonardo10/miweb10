@@ -1,0 +1,158 @@
+/* ===== ESTILO GENERAL ===== */
+body {
+  background-color: #FFF3E0;
+  color: #333;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* ===== HEADER ===== */
+header {
+  background-color: #BF360C;
+  color: white;
+  padding: 15px;
+}
+
+h1 {
+  margin: 0;
+}
+
+/* ===== TITULOS ===== */
+h2, h3 {
+  color: #BF360C;
+}
+
+/* ===== NAVEGACION ===== */
+nav {
+  background-color: #FFCCBC;
+  padding: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  margin: 15px;
+  font-weight: bold;
+  padding: 5px;
+}
+
+nav a:hover {
+  background-color: #BF360C;
+  color: white;
+  border-radius: 5px;
+}
+
+/* ===== SECCIONES ===== */
+section {
+  margin: 20px;
+  padding: 15px;
+  background-color: #FFFFFF;
+  border-radius: 10px;
+}
+
+/* ===== PARRAFOS ===== */
+p {
+  text-align: center;
+  line-height: 1.6;
+}
+
+/* ===== TABLAS ===== */
+table {
+  border-collapse: collapse;
+  margin: auto;
+  width: 90%;
+  background-color: #FFF;
+}
+
+th {
+  background-color: #BF360C;
+  color: white;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+tr:hover {
+  background-color: #FFE0B2;
+}
+
+/* ===== IMAGENES ===== */
+img {
+  border-radius: 10px;
+  margin: 10px;
+  transition: transform 0.3s;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
+
+/* ===== BOTONES ===== */
+button {
+  background-color: #BF360C;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #8D2C0A;
+}
+
+/* ===== LISTAS ===== */
+ul, ol {
+  text-align: center;
+  list-style-position: inside;
+}
+
+/* ===== BLOCKQUOTE ===== */
+blockquote {
+  font-style: italic;
+  background-color: #FFE0B2;
+  padding: 15px;
+  border-left: 5px solid #BF360C;
+  border-radius: 5px;
+  display: inline-block;
+}
+
+/* ===== ASIDE ===== */
+aside {
+  margin: 20px;
+  padding: 15px;
+  background-color: #FFCCBC;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* ===== VIDEO Y AUDIO ===== */
+video, audio {
+  margin: 15px;
+  border-radius: 10px;
+}
+
+/* ===== IFRAME ===== */
+iframe {
+  margin: 15px;
+  border: 3px solid #BF360C;
+  border-radius: 10px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #BF360C;
+  color: white;
+  padding: 10px;
+}
+
+/* ===== LINEA HR ===== */
+hr {
+  border: none;
+  height: 2px;
+  background-color: #BF360C;
+  margin: 20px;
+}
